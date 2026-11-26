@@ -15,9 +15,12 @@ export const AEVUM_TESTNET = {
     domainSeparator: '0x7838e6c46f8f9874236c9747d9896552a03d22c7c3e701b198879de2cb658022',
   },
   routerDeployment: {
-    status: 'PENDING_TESTNET_FAUCET' as 'PENDING_TESTNET_FAUCET' | 'DEPLOYED_LIVE',
+    status: 'DEPLOYED_LIVE' as 'PENDING_TESTNET_FAUCET' | 'DEPLOYED_LIVE',
     deployer: '0xEcA8Ac4BE10da6977f19Dc7D85Bb5951914B97B5',
-    routerAddress: '0x0000000000000000000000000000000000000000',
+    routerAddress: '0xF7Cbd0ca6c7A7360C9792fE3CE94656a4A01070B',
+    deployTxHash: '0x13f27fbf4d2a076dec010fe4fbcb45a81c36098fd6d394301f40d7f0623d5a7b',
+    deployBlock: 4171879,
+    domainSeparator: '0x5e3dabfcd4724b6e255cdae5485aadbdfd8f65bb478524900b385327f1436a65',
   },
 } as const;
 

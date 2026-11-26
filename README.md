@@ -18,10 +18,14 @@ cd contracts && forge test -vv
 cd web && npm test && npm run build
 ```
 
-## QDay Aevum Testnet (`Chain ID 44005`)
+## QDay Aevum Testnet (`Chain ID 44005`) — Live Deployment
 - **RPC**: `https://rpc-test.qday.info` · **Explorer**: `https://explorer-test.qday.info`
-- **Live `tUSD8` Token**: `0x456569838f1d43009A91ebA4263147Afd7233483`
-- **`AevumPayRouter`**: `[Pending free tQDAY faucet claim on https://faucet.qday.info — ready via contracts/script/DeployAevumTestnet.s.sol]`
+- **Live `tUSD8` Token**: [`0x456569838f1d43009A91ebA4263147Afd7233483`](https://explorer-test.qday.info/address/0x456569838f1d43009A91ebA4263147Afd7233483) (FiatTokenV2.2 proxy, `version="2"`, 6 decimals)
+- **Live `AevumPayRouter`**: [`0xF7Cbd0ca6c7A7360C9792fE3CE94656a4A01070B`](https://explorer-test.qday.info/address/0xF7Cbd0ca6c7A7360C9792fE3CE94656a4A01070B)
+  - Deploy TX: [`0x13f27fbf4d2a076dec010fe4fbcb45a81c36098fd6d394301f40d7f0623d5a7b`](https://explorer-test.qday.info/tx/0x13f27fbf4d2a076dec010fe4fbcb45a81c36098fd6d394301f40d7f0623d5a7b) (Block `#4,171,879`)
+  - On-chain verified `tusd8()` = `0x456569838f1d43009A91ebA4263147Afd7233483`
+  - On-chain verified `domainSeparator()` = `0x5e3dabfcd4724b6e255cdae5485aadbdfd8f65bb478524900b385327f1436a65`
+- **Live Interactive Web Console**: https://z121245017-ai.github.io/aevumpay/
 
 ## License
 MIT

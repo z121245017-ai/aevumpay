@@ -69,6 +69,15 @@ export default function App() {
 
   const [receipts, setReceipts] = useState<ReceiptItem[]>([
     {
+      id: 'router-live',
+      rail: 'AevumPayRouter Live',
+      status: 'SETTLED',
+      summary: 'AevumPayRouter Deployed on QDay Aevum (44005) · Block #4,171,879',
+      detail: 'Contract 0xF7Cb...070B wired to live tUSD8 (0x4565...3483) · TX 0x13f27fbf...23d5a7b',
+      nonce: AEVUM_TESTNET.routerDeployment.deployTxHash,
+      gasPaidByPayer: '0.0000 tQDAY (relayed)',
+    },
+    {
       id: 'init',
       rail: 'tUSD8 Live Probe',
       status: 'SETTLED',
@@ -215,18 +224,26 @@ export default function App() {
 
       <section className="kpis">
         <div className="kpi">
-          <div className="kpi-l">Live tUSD8 Proxy (44005)</div>
-          <div className="kpi-v mono" style={{ fontSize: 13 }}>
+          <div className="kpi-l">Live AevumPayRouter &amp; tUSD8 (44005)</div>
+          <div className="kpi-v mono" style={{ fontSize: 13, display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+            <a
+              className="link"
+              href={`${AEVUM_TESTNET.explorer}/address/${AEVUM_TESTNET.routerDeployment.routerAddress}`}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Router 0xF7Cb...070B <ExternalLink size={12} />
+            </a>
             <a
               className="link"
               href={`${AEVUM_TESTNET.explorer}/address/${AEVUM_TESTNET.tusd8.address}`}
               target="_blank"
               rel="noreferrer"
             >
-              0x4565...3483 <ExternalLink size={12} />
+              tUSD8 0x4565...3483 <ExternalLink size={12} />
             </a>
           </div>
-          <div className="kpi-s">FiatTokenV2.2 · EIP-3009 + EIP-2612 verified</div>
+          <div className="kpi-s">Deployed Block #4,171,879 · EIP-3009 + EIP-2612 verified</div>
         </div>
         <div className="kpi">
           <div className="kpi-l">Payer Gas Required</div>
@@ -430,7 +447,7 @@ export default function App() {
               QDay Aevum 44005
             </span>
           </div>
-          <div className="pbody">
+          <div className="pbody receipts-scroll">
             {receipts.map((r) => (
               <div key={r.id} className="card">
                 <div className="card-top">

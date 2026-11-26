@@ -78,10 +78,12 @@ html, body, #root {
 }
 .btn.primary { background: linear-gradient(135deg, #00d4aa, #0ea5e9); border-color: #5eead4; color: #031512; }
 .btn.danger { background: #dc2626; border-color: #f87171; color: #fff; }
+.btn:disabled { opacity: 0.42; cursor: not-allowed; filter: grayscale(0.45); }
 .codebox {
   background: #070c13; border: 1px dashed var(--border-hi); border-radius: 8px;
-  padding: 9px 11px; font-size: 10.8px; color: #a5b4fc; overflow-x: auto; white-space: pre;
+  padding: 9px 11px; font-size: 10.6px; color: #a5b4fc; overflow: auto; max-height: 210px; white-space: pre;
 }
+.pbody.receipts-scroll { max-height: 560px; overflow-y: auto; }
 .card {
   padding: 9px 11px; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--border);
   display: flex; flex-direction: column; gap: 4px;
