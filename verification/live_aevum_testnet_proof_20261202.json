@@ -1,0 +1,158 @@
+{
+  "network": "QDay Aevum Testnet",
+  "chain_id": 44005,
+  "rpc_url": "https://rpc-test.qday.info",
+  "recorded_at_utc": "2026-12-02T12:34:14Z",
+  "contracts": {
+    "router_v1": "0xF7Cbd0ca6c7A7360C9792fE3CE94656a4A01070B",
+    "tusd8": "0x456569838f1d43009A91ebA4263147Afd7233483"
+  },
+  "actors": {
+    "payer_testnet_deployer": "0xEcA8Ac4BE10da6977f19Dc7D85Bb5951914B97B5",
+    "merchant": "0x445F7447532d3e9300194E289C7C023A5f3CFc9E",
+    "partner": "0x0Cf943E4043b47D2ccba0ca94a2d45989a3fF260"
+  },
+  "balances_micro_tusd8": {
+    "before": {
+      "payer_0xEcA8": 1000000,
+      "merchant_0x445F": 0,
+      "partner_0x0Cf9": 0,
+      "router_0xF7Cb": 0
+    },
+    "after": {
+      "payer_0xEcA8": 49999,
+      "merchant_0x445F": 820001,
+      "partner_0x0Cf9": 30000,
+      "router_0xF7Cb": 100000
+    },
+    "conservation_before": 1000000,
+    "conservation_after": 1000000,
+    "conservation_exact": true
+  },
+  "router_counters_after": {
+    "totalInvoicesSettled": 2,
+    "totalVolumeSettledMicro": 850001,
+    "totalAgentVouchersRedeemed": 1,
+    "escrowId": 1,
+    "budgetId": 1
+  },
+  "pillar1_invoice": {
+    "invoiceLabel": "aevumpay-live-v1-1796214751",
+    "invoiceId": "0xe887818dde135f999eab8217950b5613d3642e47c465481c7eb1070274bdd580",
+    "totalAmountMicro": 500001,
+    "splitBps": 500,
+    "merchantReceivedMicro": 475001,
+    "partnerReceivedMicro": 25000
+  },
+  "pillar2_escrow": {
+    "escrowId": 1,
+    "milestonesMicro": [
+      150000,
+      100000
+    ],
+    "releasedMicro": 150000,
+    "remainingEscrowedMicro": 100000
+  },
+  "pillar3_agent_budget": {
+    "budgetId": 1,
+    "fundedMicro": 249999,
+    "perTxCapMicro": 100000,
+    "dailyCapMicro": 200000,
+    "restrictMerchants": true,
+    "redeemedMicro": 99999,
+    "revokedReturnedMicro": 150000
+  },
+  "transactions": {
+    "pillar1_approve": {
+      "tx_hash": "0x8f2e9c2d0949d1fa5aa37ad8437061f2d0fb122dfaf2602d5393207e06e76ba9",
+      "explorer_url": "https://explorer-test.qday.info/tx/0x8f2e9c2d0949d1fa5aa37ad8437061f2d0fb122dfaf2602d5393207e06e76ba9",
+      "block_number": 4685492,
+      "gas_used": 55580,
+      "status": "success",
+      "log_count": 1
+    },
+    "pillar1_settle_invoice_direct": {
+      "tx_hash": "0x209b4d1e81f8be0cec1fc855f3e49726ea085cb6b6e412bcf4cd2fcb7db5166b",
+      "explorer_url": "https://explorer-test.qday.info/tx/0x209b4d1e81f8be0cec1fc855f3e49726ea085cb6b6e412bcf4cd2fcb7db5166b",
+      "block_number": 4685515,
+      "gas_used": 333022,
+      "status": "success",
+      "log_count": 4
+    },
+    "pillar2_approve": {
+      "tx_hash": "0x75ba267d951e66cb4c960798493ec1bcddc845569151660f42ad3bd612228a75",
+      "explorer_url": "https://explorer-test.qday.info/tx/0x75ba267d951e66cb4c960798493ec1bcddc845569151660f42ad3bd612228a75",
+      "block_number": 4685533,
+      "gas_used": 55580,
+      "status": "success",
+      "log_count": 1
+    },
+    "pillar2_fund_escrow_direct": {
+      "tx_hash": "0x04e5a1413856cca8bebf3143c16b0b9a6b879c734ad382365beba35d586092a9",
+      "explorer_url": "https://explorer-test.qday.info/tx/0x04e5a1413856cca8bebf3143c16b0b9a6b879c734ad382365beba35d586092a9",
+      "block_number": 4685537,
+      "gas_used": 283870,
+      "status": "success",
+      "log_count": 2
+    },
+    "pillar2_release_milestone_1": {
+      "tx_hash": "0x917a451f3ad973dcc77a77916e37917ff51d3f9176e5732daa5a3c7711f2ba44",
+      "explorer_url": "https://explorer-test.qday.info/tx/0x917a451f3ad973dcc77a77916e37917ff51d3f9176e5732daa5a3c7711f2ba44",
+      "block_number": 4685544,
+      "gas_used": 95147,
+      "status": "success",
+      "log_count": 2
+    },
+    "pillar3_approve": {
+      "tx_hash": "0x9ec9ed148ac83cc542f43f83b16af9aedf63115fbc8dd99aa3fabdc2da76c1be",
+      "explorer_url": "https://explorer-test.qday.info/tx/0x9ec9ed148ac83cc542f43f83b16af9aedf63115fbc8dd99aa3fabdc2da76c1be",
+      "block_number": 4685549,
+      "gas_used": 55580,
+      "status": "success",
+      "log_count": 1
+    },
+    "pillar3_create_agent_budget": {
+      "tx_hash": "0xd9a597a25b13d7eff2d2fbff8582cf240c8c9ae2ec90c146b18e036e231d5989",
+      "explorer_url": "https://explorer-test.qday.info/tx/0xd9a597a25b13d7eff2d2fbff8582cf240c8c9ae2ec90c146b18e036e231d5989",
+      "block_number": 4685554,
+      "gas_used": 241145,
+      "status": "success",
+      "log_count": 3
+    },
+    "pillar3_redeem_agent_voucher": {
+      "tx_hash": "0x406bddebd8138bbcf3b0e8afd4d76ad360626b79034a6e7460fb985d9497c6ce",
+      "explorer_url": "https://explorer-test.qday.info/tx/0x406bddebd8138bbcf3b0e8afd4d76ad360626b79034a6e7460fb985d9497c6ce",
+      "block_number": 4685563,
+      "gas_used": 148768,
+      "status": "success",
+      "log_count": 2
+    },
+    "pillar3_revoke_agent_budget": {
+      "tx_hash": "0xf2f064bd207e2931c4034b419b401a86a31b46b32e1f490dd33f3e872d945af6",
+      "explorer_url": "https://explorer-test.qday.info/tx/0xf2f064bd207e2931c4034b419b401a86a31b46b32e1f490dd33f3e872d945af6",
+      "block_number": 4685569,
+      "gas_used": 77145,
+      "status": "success",
+      "log_count": 2
+    },
+    "pillar4_settle_invoice_eip3009_gasless": {
+      "tx_hash": "0x548bdfeec6222b7fda930fc84433d62a0ce6ce7f44805cfa6a5e015733d81e81",
+      "explorer_url": "https://explorer-test.qday.info/tx/0x548bdfeec6222b7fda930fc84433d62a0ce6ce7f44805cfa6a5e015733d81e81",
+      "block_number": 4685747,
+      "gas_used": 302404,
+      "status": "success",
+      "log_count": 5,
+      "zero_approve_tx": true
+    }
+  },
+  "pillar4_eip3009_gasless_invoice": {
+    "invoiceLabel": "aevumpay-live-eip3009-1796215015",
+    "invoiceId": "0x6b025af50f5211edef938ecf529c905c92aee7467142ba274204bdfc39bad953",
+    "totalAmountMicro": 100001,
+    "splitBps": 500,
+    "merchantReceivedMicro": 95001,
+    "partnerReceivedMicro": 5000,
+    "tusd8DomainSeparator": "0x7838e6c46f8f9874236c9747d9896552a03d22c7c3e701b198879de2cb658022",
+    "gaslessEip3009": true
+  }
+}
